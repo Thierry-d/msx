@@ -1,0 +1,205 @@
+{
+  "headline": "My Audio Hub",
+  "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+  "menu": [
+    {
+      "icon": "album",
+      "label": "Albums",
+      "data": {
+        "type": "pages",
+        "headline": "Album Library",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,4,4",
+          "color": "msx-glass",
+          "icon": "msx-white-soft:album"
+        },
+        "items": [
+          {
+            "title": "Midnight Sessions",
+            "titleFooter": "3 Tracks • Electronic",
+            "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Midnight+Sessions",
+            "imageFiller": "cover",
+            "action": "panel:data",
+            "data": {
+              "headline": "Midnight Sessions",
+              "background": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1920&q=80",
+              "template": {
+                "type": "default",
+                "layout": "0,0,12,1",
+                "color": "msx-black-soft",
+                "icon": "msx-white-soft:music-note"
+              },
+              "items": [
+                {
+                  "title": "▶ Play Full Album",
+                  "icon": "play-arrow",
+                  "color": "msx-white-soft",
+                  "action": "playlist:auto:0",
+                  "data": {
+                    "items": [
+                      {
+                        "label": "01. Acoustic Breeze",
+                        "playerLabel": "Midnight Sessions - 01. Acoustic Breeze",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Midnight+Sessions",
+                        "background": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+                      },
+                      {
+                        "label": "02. Midnight Groove",
+                        "playerLabel": "Midnight Sessions - 02. Midnight Groove",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Midnight+Sessions",
+                        "background": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"
+                      },
+                      {
+                        "label": "03. Horizon Drift",
+                        "playerLabel": "Midnight Sessions - 03. Horizon Drift",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Midnight+Sessions",
+                        "background": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "title": "01. Acoustic Breeze",
+                  "label": "06:12",
+                  "playerLabel": "Midnight Sessions - 01. Acoustic Breeze",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Midnight+Sessions",
+                  "action": "audio:https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+                },
+                {
+                  "title": "02. Midnight Groove",
+                  "label": "07:05",
+                  "playerLabel": "Midnight Sessions - 02. Midnight Groove",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Midnight+Sessions",
+                  "action": "audio:https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"
+                },
+                {
+                  "title": "03. Horizon Drift",
+                  "label": "05:44",
+                  "playerLabel": "Midnight Sessions - 03. Horizon Drift",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Midnight+Sessions",
+                  "action": "audio:https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3"
+                }
+              ]
+            }
+          },
+          {
+            "title": "Ambient Echoes",
+            "titleFooter": "2 Tracks • Ambient",
+            "image": "https://via.placeholder.com/400x400/1f4068/ffffff?text=Ambient+Echoes",
+            "imageFiller": "cover",
+            "action": "panel:data",
+            "data": {
+              "headline": "Ambient Echoes",
+              "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+              "template": {
+                "type": "default",
+                "layout": "0,0,12,1",
+                "color": "msx-black-soft",
+                "icon": "msx-white-soft:music-note"
+              },
+              "items": [
+                {
+                  "title": "▶ Play Full Album",
+                  "icon": "play-arrow",
+                  "color": "msx-white-soft",
+                  "action": "playlist:auto:0",
+                  "data": {
+                    "items": [
+                      {
+                        "label": "01. Deep Space",
+                        "playerLabel": "Ambient Echoes - 01. Deep Space",
+                        "image": "https://via.placeholder.com/400x400/1f4068/ffffff?text=Ambient+Echoes",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3"
+                      },
+                      {
+                        "label": "02. Solar Wind",
+                        "playerLabel": "Ambient Echoes - 02. Solar Wind",
+                        "image": "https://via.placeholder.com/400x400/1f4068/ffffff?text=Ambient+Echoes",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "title": "01. Deep Space",
+                  "label": "05:02",
+                  "playerLabel": "Ambient Echoes - 01. Deep Space",
+                  "image": "https://via.placeholder.com/400x400/1f4068/ffffff?text=Ambient+Echoes",
+                  "action": "audio:https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3"
+                },
+                {
+                  "title": "02. Solar Wind",
+                  "label": "05:53",
+                  "playerLabel": "Ambient Echoes - 02. Solar Wind",
+                  "image": "https://via.placeholder.com/400x400/1f4068/ffffff?text=Ambient+Echoes",
+                  "action": "audio:https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "icon": "radio",
+      "label": "Live Radio",
+      "data": {
+        "type": "pages",
+        "headline": "Online Radio Streams",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,4,3",
+          "color": "msx-glass",
+          "icon": "msx-white-soft:radio"
+        },
+        "items": [
+          {
+            "title": "SomaFM: Groove Salad",
+            "titleFooter": "Ambient / Downtempo • Live",
+            "playerLabel": "SomaFM - Groove Salad (Live)",
+            "image": "https://via.placeholder.com/400x300/0f3460/ffffff?text=Groove+Salad",
+            "action": "audio:https://ice1.somafm.com/groovesalad-128-mp3"
+          },
+          {
+            "title": "SomaFM: Drone Zone",
+            "titleFooter": "Atmospheric / Space • Live",
+            "playerLabel": "SomaFM - Drone Zone (Live)",
+            "image": "https://via.placeholder.com/400x300/533483/ffffff?text=Drone+Zone",
+            "action": "audio:https://ice1.somafm.com/dronezone-128-mp3"
+          }
+        ]
+      }
+    },
+    {
+      "icon": "settings",
+      "label": "Info & Setup",
+      "data": {
+        "type": "pages",
+        "headline": "Portal Settings",
+        "template": {
+          "type": "button",
+          "layout": "0,0,6,2",
+          "color": "msx-black-soft"
+        },
+        "items": [
+          {
+            "title": "Reload Portal",
+            "icon": "refresh",
+            "action": "reload"
+          },
+          {
+            "title": "Media Station X Settings",
+            "icon": "tune",
+            "action": "settings"
+          }
+        ]
+      }
+    }
+  ]
+}
