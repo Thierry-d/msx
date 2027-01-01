@@ -1,5 +1,5 @@
 {
-  "headline": "My Audio Hub",
+  "headline": "My Menu",
   "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
   "menu": [
     {
@@ -16,84 +16,13 @@
         },
         "items": [
           {
-            "title": "Midnight Sessions",
-            "titleFooter": "3 Tracks • Electronic",
-            "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Midnight+Sessions",
+            "title": "01-Rocky road to Dublin T100",
+            "titleFooter": "6 Tracks",
+            "image": "https://via.placeholder.com/400x400/162447/ffffff?text=01-Rocky%20road%20to%20Dublin%20T100",
             "imageFiller": "cover",
             "action": "panel:data",
             "data": {
-              "headline": "Midnight Sessions",
-              "background": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1920&q=80",
-              "template": {
-                "type": "default",
-                "layout": "0,0,12,1",
-                "color": "msx-black-soft",
-                "icon": "msx-white-soft:music-note"
-              },
-              "items": [
-                {
-                  "title": "▶ Play Full Album",
-                  "icon": "play-arrow",
-                  "color": "msx-white-soft",
-                  "action": "playlist:auto:0",
-                  "data": {
-                    "items": [
-                      {
-                        "label": "01. Acoustic Breeze",
-                        "playerLabel": "Midnight Sessions - 01. Acoustic Breeze",
-                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Midnight+Sessions",
-                        "background": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1920&q=80",
-                        "action": "audio:https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
-                      },
-                      {
-                        "label": "02. Midnight Groove",
-                        "playerLabel": "Midnight Sessions - 02. Midnight Groove",
-                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Midnight+Sessions",
-                        "background": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1920&q=80",
-                        "action": "audio:https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"
-                      },
-                      {
-                        "label": "03. Horizon Drift",
-                        "playerLabel": "Midnight Sessions - 03. Horizon Drift",
-                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Midnight+Sessions",
-                        "background": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1920&q=80",
-                        "action": "audio:https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3"
-                      }
-                    ]
-                  }
-                },
-                {
-                  "title": "01. Acoustic Breeze",
-                  "label": "06:12",
-                  "playerLabel": "Midnight Sessions - 01. Acoustic Breeze",
-                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Midnight+Sessions",
-                  "action": "audio:https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
-                },
-                {
-                  "title": "02. Midnight Groove",
-                  "label": "07:05",
-                  "playerLabel": "Midnight Sessions - 02. Midnight Groove",
-                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Midnight+Sessions",
-                  "action": "audio:https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"
-                },
-                {
-                  "title": "03. Horizon Drift",
-                  "label": "05:44",
-                  "playerLabel": "Midnight Sessions - 03. Horizon Drift",
-                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Midnight+Sessions",
-                  "action": "audio:https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3"
-                }
-              ]
-            }
-          },
-          {
-            "title": "Ambient Echoes",
-            "titleFooter": "2 Tracks • Ambient",
-            "image": "https://via.placeholder.com/400x400/1f4068/ffffff?text=Ambient+Echoes",
-            "imageFiller": "cover",
-            "action": "panel:data",
-            "data": {
-              "headline": "Ambient Echoes",
+              "headline": "01-Rocky road to Dublin T100",
               "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
               "template": {
                 "type": "default",
@@ -110,68 +39,2040 @@
                   "data": {
                     "items": [
                       {
-                        "label": "01. Deep Space",
-                        "playerLabel": "Ambient Echoes - 01. Deep Space",
-                        "image": "https://via.placeholder.com/400x400/1f4068/ffffff?text=Ambient+Echoes",
+                        "label": "01. Rocky Road to Dublin T100 - alto1-alto2",
+                        "playerLabel": "01-Rocky road to Dublin T100 - 01. Rocky Road to Dublin T100 - alto1-alto2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=01-Rocky%20road%20to%20Dublin%20T100",
                         "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
-                        "action": "audio:https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3"
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1TPSFpxYcseGfHM42RP0PG9onHanBK9u7"
                       },
                       {
-                        "label": "02. Solar Wind",
-                        "playerLabel": "Ambient Echoes - 02. Solar Wind",
-                        "image": "https://via.placeholder.com/400x400/1f4068/ffffff?text=Ambient+Echoes",
+                        "label": "02. Rocky Road to Dublin T100 - basse1-basse2",
+                        "playerLabel": "01-Rocky road to Dublin T100 - 02. Rocky Road to Dublin T100 - basse1-basse2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=01-Rocky%20road%20to%20Dublin%20T100",
                         "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
-                        "action": "audio:https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3"
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1Gn6zwO2DClRmCVUP5Brlch2VWyxVnBc5"
+                      },
+                      {
+                        "label": "03. Rocky Road to Dublin T100 - piano",
+                        "playerLabel": "01-Rocky road to Dublin T100 - 03. Rocky Road to Dublin T100 - piano",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=01-Rocky%20road%20to%20Dublin%20T100",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1r91cZufW0qNIWQTVng_XWjeLdM4YyR5t"
+                      },
+                      {
+                        "label": "04. Rocky Road to Dublin T100 - soprane1-soprane2",
+                        "playerLabel": "01-Rocky road to Dublin T100 - 04. Rocky Road to Dublin T100 - soprane1-soprane2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=01-Rocky%20road%20to%20Dublin%20T100",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1BoR47rGqyOIvLNXC-xTYiD7uJavdAsXz"
+                      },
+                      {
+                        "label": "05. Rocky Road to Dublin T100 - tenor",
+                        "playerLabel": "01-Rocky road to Dublin T100 - 05. Rocky Road to Dublin T100 - tenor",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=01-Rocky%20road%20to%20Dublin%20T100",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1Bofn9RZRxzWqhAWbL1Hseq_LLAfMUBpu"
+                      },
+                      {
+                        "label": "06. Rocky Road to Dublin T100 - tutti",
+                        "playerLabel": "01-Rocky road to Dublin T100 - 06. Rocky Road to Dublin T100 - tutti",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=01-Rocky%20road%20to%20Dublin%20T100",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1CJs99l_T5OgH-DBMR8KiPZrC0PwpekyA"
                       }
                     ]
                   }
                 },
                 {
-                  "title": "01. Deep Space",
-                  "label": "05:02",
-                  "playerLabel": "Ambient Echoes - 01. Deep Space",
-                  "image": "https://via.placeholder.com/400x400/1f4068/ffffff?text=Ambient+Echoes",
-                  "action": "audio:https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3"
+                  "title": "01. Rocky Road to Dublin T100 - alto1-alto2",
+                  "playerLabel": "01-Rocky road to Dublin T100 - 01. Rocky Road to Dublin T100 - alto1-alto2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=01-Rocky%20road%20to%20Dublin%20T100",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1TPSFpxYcseGfHM42RP0PG9onHanBK9u7"
                 },
                 {
-                  "title": "02. Solar Wind",
-                  "label": "05:53",
-                  "playerLabel": "Ambient Echoes - 02. Solar Wind",
-                  "image": "https://via.placeholder.com/400x400/1f4068/ffffff?text=Ambient+Echoes",
-                  "action": "audio:https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3"
+                  "title": "02. Rocky Road to Dublin T100 - basse1-basse2",
+                  "playerLabel": "01-Rocky road to Dublin T100 - 02. Rocky Road to Dublin T100 - basse1-basse2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=01-Rocky%20road%20to%20Dublin%20T100",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1Gn6zwO2DClRmCVUP5Brlch2VWyxVnBc5"
+                },
+                {
+                  "title": "03. Rocky Road to Dublin T100 - piano",
+                  "playerLabel": "01-Rocky road to Dublin T100 - 03. Rocky Road to Dublin T100 - piano",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=01-Rocky%20road%20to%20Dublin%20T100",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1r91cZufW0qNIWQTVng_XWjeLdM4YyR5t"
+                },
+                {
+                  "title": "04. Rocky Road to Dublin T100 - soprane1-soprane2",
+                  "playerLabel": "01-Rocky road to Dublin T100 - 04. Rocky Road to Dublin T100 - soprane1-soprane2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=01-Rocky%20road%20to%20Dublin%20T100",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1BoR47rGqyOIvLNXC-xTYiD7uJavdAsXz"
+                },
+                {
+                  "title": "05. Rocky Road to Dublin T100 - tenor",
+                  "playerLabel": "01-Rocky road to Dublin T100 - 05. Rocky Road to Dublin T100 - tenor",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=01-Rocky%20road%20to%20Dublin%20T100",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1Bofn9RZRxzWqhAWbL1Hseq_LLAfMUBpu"
+                },
+                {
+                  "title": "06. Rocky Road to Dublin T100 - tutti",
+                  "playerLabel": "01-Rocky road to Dublin T100 - 06. Rocky Road to Dublin T100 - tutti",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=01-Rocky%20road%20to%20Dublin%20T100",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1CJs99l_T5OgH-DBMR8KiPZrC0PwpekyA"
                 }
               ]
             }
-          }
-        ]
-      }
-    },
-    {
-      "icon": "radio",
-      "label": "Live Radio",
-      "data": {
-        "type": "pages",
-        "headline": "Online Radio Streams",
-        "template": {
-          "type": "separate",
-          "layout": "0,0,4,3",
-          "color": "msx-glass",
-          "icon": "msx-white-soft:radio"
-        },
-        "items": [
-          {
-            "title": "SomaFM: Groove Salad",
-            "titleFooter": "Ambient / Downtempo • Live",
-            "playerLabel": "SomaFM - Groove Salad (Live)",
-            "image": "https://via.placeholder.com/400x300/0f3460/ffffff?text=Groove+Salad",
-            "action": "audio:https://ice1.somafm.com/groovesalad-128-mp3"
           },
           {
-            "title": "SomaFM: Drone Zone",
-            "titleFooter": "Atmospheric / Space • Live",
-            "playerLabel": "SomaFM - Drone Zone (Live)",
-            "image": "https://via.placeholder.com/400x300/533483/ffffff?text=Drone+Zone",
-            "action": "audio:https://ice1.somafm.com/dronezone-128-mp3"
+            "title": "02-The Wild Rover",
+            "titleFooter": "10 Tracks",
+            "image": "https://via.placeholder.com/400x400/162447/ffffff?text=02-The%20Wild%20Rover",
+            "imageFiller": "cover",
+            "action": "panel:data",
+            "data": {
+              "headline": "02-The Wild Rover",
+              "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+              "template": {
+                "type": "default",
+                "layout": "0,0,12,1",
+                "color": "msx-black-soft",
+                "icon": "msx-white-soft:music-note"
+              },
+              "items": [
+                {
+                  "title": "▶ Play Full Album",
+                  "icon": "play-arrow",
+                  "color": "msx-white-soft",
+                  "action": "playlist:auto:0",
+                  "data": {
+                    "items": [
+                      {
+                        "label": "01. The wild rover - Accompagnement",
+                        "playerLabel": "02-The Wild Rover - 01. The wild rover - Accompagnement",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=02-The%20Wild%20Rover",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1roQLHKTan2iW7fRsCgp6q6el0mvrxIad"
+                      },
+                      {
+                        "label": "02. TheWildRover - alto1",
+                        "playerLabel": "02-The Wild Rover - 02. TheWildRover - alto1",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=02-The%20Wild%20Rover",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1xEQW4pleSDRUwuwXNUJ-RVcuvMciQrsV"
+                      },
+                      {
+                        "label": "03. TheWildRover - alto2",
+                        "playerLabel": "02-The Wild Rover - 03. TheWildRover - alto2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=02-The%20Wild%20Rover",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1vVQPypDHEydHmfdEogY38oD5W6iivEII"
+                      },
+                      {
+                        "label": "04. TheWildRover - basse1",
+                        "playerLabel": "02-The Wild Rover - 04. TheWildRover - basse1",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=02-The%20Wild%20Rover",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1sHlXLN33JArJHgyl65FYT5laaqgRwU3i"
+                      },
+                      {
+                        "label": "05. TheWildRover - basse2",
+                        "playerLabel": "02-The Wild Rover - 05. TheWildRover - basse2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=02-The%20Wild%20Rover",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1LgLB-BF0XmNHBBjnB9mY5bxzCTujU0vz"
+                      },
+                      {
+                        "label": "06. TheWildRover - piano",
+                        "playerLabel": "02-The Wild Rover - 06. TheWildRover - piano",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=02-The%20Wild%20Rover",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1xLK3I-0r0mO6zktEhCpB7KD6WzG8xXtt"
+                      },
+                      {
+                        "label": "07. TheWildRover - soprane1",
+                        "playerLabel": "02-The Wild Rover - 07. TheWildRover - soprane1",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=02-The%20Wild%20Rover",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=10-Nl0FrYwzUkms-7GKyYwEr9Zkh3b39q"
+                      },
+                      {
+                        "label": "08. TheWildRover - soprane2",
+                        "playerLabel": "02-The Wild Rover - 08. TheWildRover - soprane2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=02-The%20Wild%20Rover",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1bd9IISd_CRlMzfegtdqiTKyZRhAStIfe"
+                      },
+                      {
+                        "label": "09. TheWildRover - tenor",
+                        "playerLabel": "02-The Wild Rover - 09. TheWildRover - tenor",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=02-The%20Wild%20Rover",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1IbMX4m2o9Nhn2z_Wo3BqUnWL-N_SWwvt"
+                      },
+                      {
+                        "label": "10. TheWildRover - tutti",
+                        "playerLabel": "02-The Wild Rover - 10. TheWildRover - tutti",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=02-The%20Wild%20Rover",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1L44NPTP1Z_ncPhgNySfeTEp7gCgJzZ49"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "title": "01. The wild rover - Accompagnement",
+                  "playerLabel": "02-The Wild Rover - 01. The wild rover - Accompagnement",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=02-The%20Wild%20Rover",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1roQLHKTan2iW7fRsCgp6q6el0mvrxIad"
+                },
+                {
+                  "title": "02. TheWildRover - alto1",
+                  "playerLabel": "02-The Wild Rover - 02. TheWildRover - alto1",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=02-The%20Wild%20Rover",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1xEQW4pleSDRUwuwXNUJ-RVcuvMciQrsV"
+                },
+                {
+                  "title": "03. TheWildRover - alto2",
+                  "playerLabel": "02-The Wild Rover - 03. TheWildRover - alto2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=02-The%20Wild%20Rover",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1vVQPypDHEydHmfdEogY38oD5W6iivEII"
+                },
+                {
+                  "title": "04. TheWildRover - basse1",
+                  "playerLabel": "02-The Wild Rover - 04. TheWildRover - basse1",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=02-The%20Wild%20Rover",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1sHlXLN33JArJHgyl65FYT5laaqgRwU3i"
+                },
+                {
+                  "title": "05. TheWildRover - basse2",
+                  "playerLabel": "02-The Wild Rover - 05. TheWildRover - basse2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=02-The%20Wild%20Rover",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1LgLB-BF0XmNHBBjnB9mY5bxzCTujU0vz"
+                },
+                {
+                  "title": "06. TheWildRover - piano",
+                  "playerLabel": "02-The Wild Rover - 06. TheWildRover - piano",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=02-The%20Wild%20Rover",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1xLK3I-0r0mO6zktEhCpB7KD6WzG8xXtt"
+                },
+                {
+                  "title": "07. TheWildRover - soprane1",
+                  "playerLabel": "02-The Wild Rover - 07. TheWildRover - soprane1",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=02-The%20Wild%20Rover",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=10-Nl0FrYwzUkms-7GKyYwEr9Zkh3b39q"
+                },
+                {
+                  "title": "08. TheWildRover - soprane2",
+                  "playerLabel": "02-The Wild Rover - 08. TheWildRover - soprane2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=02-The%20Wild%20Rover",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1bd9IISd_CRlMzfegtdqiTKyZRhAStIfe"
+                },
+                {
+                  "title": "09. TheWildRover - tenor",
+                  "playerLabel": "02-The Wild Rover - 09. TheWildRover - tenor",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=02-The%20Wild%20Rover",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1IbMX4m2o9Nhn2z_Wo3BqUnWL-N_SWwvt"
+                },
+                {
+                  "title": "10. TheWildRover - tutti",
+                  "playerLabel": "02-The Wild Rover - 10. TheWildRover - tutti",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=02-The%20Wild%20Rover",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1L44NPTP1Z_ncPhgNySfeTEp7gCgJzZ49"
+                }
+              ]
+            }
+          },
+          {
+            "title": "03-Pulse T94",
+            "titleFooter": "9 Tracks",
+            "image": "https://via.placeholder.com/400x400/162447/ffffff?text=03-Pulse%20T94",
+            "imageFiller": "cover",
+            "action": "panel:data",
+            "data": {
+              "headline": "03-Pulse T94",
+              "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+              "template": {
+                "type": "default",
+                "layout": "0,0,12,1",
+                "color": "msx-black-soft",
+                "icon": "msx-white-soft:music-note"
+              },
+              "items": [
+                {
+                  "title": "▶ Play Full Album",
+                  "icon": "play-arrow",
+                  "color": "msx-white-soft",
+                  "action": "playlist:auto:0",
+                  "data": {
+                    "items": [
+                      {
+                        "label": "01. Pulse - alto1",
+                        "playerLabel": "03-Pulse T94 - 01. Pulse - alto1",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=03-Pulse%20T94",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1kORwrLdIyPgGhF7kmIGZebOqbmRePRCB"
+                      },
+                      {
+                        "label": "02. Pulse - alto2",
+                        "playerLabel": "03-Pulse T94 - 02. Pulse - alto2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=03-Pulse%20T94",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1J_jJAywqBSfrDSQ7vHAJcWmUzJ_nTbLO"
+                      },
+                      {
+                        "label": "03. Pulse - basse1",
+                        "playerLabel": "03-Pulse T94 - 03. Pulse - basse1",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=03-Pulse%20T94",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1nHIpPKS3jNSDt9maDDl9Rzz6hwzd4MhC"
+                      },
+                      {
+                        "label": "04. Pulse - basse2",
+                        "playerLabel": "03-Pulse T94 - 04. Pulse - basse2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=03-Pulse%20T94",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1ciEeLwJ-bzvMVWXzCi3ftBSyhy47zG5K"
+                      },
+                      {
+                        "label": "05. Pulse - soprane1",
+                        "playerLabel": "03-Pulse T94 - 05. Pulse - soprane1",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=03-Pulse%20T94",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1bNvNQYPtAPx96QCGAuZHVs6I_kE9hcxW"
+                      },
+                      {
+                        "label": "06. Pulse - soprane2",
+                        "playerLabel": "03-Pulse T94 - 06. Pulse - soprane2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=03-Pulse%20T94",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1VvgxUKHp2Xx5k0nlLpML_xkM6Ln6rUaM"
+                      },
+                      {
+                        "label": "07. Pulse - tenor1",
+                        "playerLabel": "03-Pulse T94 - 07. Pulse - tenor1",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=03-Pulse%20T94",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1-oijBh8UcDF_sHDETq00zrHdMv92jo_6"
+                      },
+                      {
+                        "label": "08. Pulse - tenor2",
+                        "playerLabel": "03-Pulse T94 - 08. Pulse - tenor2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=03-Pulse%20T94",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1I9i_yzLwFMhKUYJY-0rDtMbQa-GKD9o_"
+                      },
+                      {
+                        "label": "09. Pulse - tutti",
+                        "playerLabel": "03-Pulse T94 - 09. Pulse - tutti",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=03-Pulse%20T94",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1pmZbonzzxpF_Rvn-fwtOa8HPOb6pACg0"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "title": "01. Pulse - alto1",
+                  "playerLabel": "03-Pulse T94 - 01. Pulse - alto1",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=03-Pulse%20T94",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1kORwrLdIyPgGhF7kmIGZebOqbmRePRCB"
+                },
+                {
+                  "title": "02. Pulse - alto2",
+                  "playerLabel": "03-Pulse T94 - 02. Pulse - alto2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=03-Pulse%20T94",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1J_jJAywqBSfrDSQ7vHAJcWmUzJ_nTbLO"
+                },
+                {
+                  "title": "03. Pulse - basse1",
+                  "playerLabel": "03-Pulse T94 - 03. Pulse - basse1",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=03-Pulse%20T94",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1nHIpPKS3jNSDt9maDDl9Rzz6hwzd4MhC"
+                },
+                {
+                  "title": "04. Pulse - basse2",
+                  "playerLabel": "03-Pulse T94 - 04. Pulse - basse2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=03-Pulse%20T94",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1ciEeLwJ-bzvMVWXzCi3ftBSyhy47zG5K"
+                },
+                {
+                  "title": "05. Pulse - soprane1",
+                  "playerLabel": "03-Pulse T94 - 05. Pulse - soprane1",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=03-Pulse%20T94",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1bNvNQYPtAPx96QCGAuZHVs6I_kE9hcxW"
+                },
+                {
+                  "title": "06. Pulse - soprane2",
+                  "playerLabel": "03-Pulse T94 - 06. Pulse - soprane2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=03-Pulse%20T94",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1VvgxUKHp2Xx5k0nlLpML_xkM6Ln6rUaM"
+                },
+                {
+                  "title": "07. Pulse - tenor1",
+                  "playerLabel": "03-Pulse T94 - 07. Pulse - tenor1",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=03-Pulse%20T94",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1-oijBh8UcDF_sHDETq00zrHdMv92jo_6"
+                },
+                {
+                  "title": "08. Pulse - tenor2",
+                  "playerLabel": "03-Pulse T94 - 08. Pulse - tenor2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=03-Pulse%20T94",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1I9i_yzLwFMhKUYJY-0rDtMbQa-GKD9o_"
+                },
+                {
+                  "title": "09. Pulse - tutti",
+                  "playerLabel": "03-Pulse T94 - 09. Pulse - tutti",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=03-Pulse%20T94",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1pmZbonzzxpF_Rvn-fwtOa8HPOb6pACg0"
+                }
+              ]
+            }
+          },
+          {
+            "title": "04-Gaelic song of the boatman",
+            "titleFooter": "5 Tracks",
+            "image": "https://via.placeholder.com/400x400/162447/ffffff?text=04-Gaelic%20song%20of%20the%20boatman",
+            "imageFiller": "cover",
+            "action": "panel:data",
+            "data": {
+              "headline": "04-Gaelic song of the boatman",
+              "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+              "template": {
+                "type": "default",
+                "layout": "0,0,12,1",
+                "color": "msx-black-soft",
+                "icon": "msx-white-soft:music-note"
+              },
+              "items": [
+                {
+                  "title": "▶ Play Full Album",
+                  "icon": "play-arrow",
+                  "color": "msx-white-soft",
+                  "action": "playlist:auto:0",
+                  "data": {
+                    "items": [
+                      {
+                        "label": "01. Gaelic Song - alto1-alto2",
+                        "playerLabel": "04-Gaelic song of the boatman - 01. Gaelic Song - alto1-alto2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=04-Gaelic%20song%20of%20the%20boatman",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1tK0TnyXIOwQO_e1qaDEACZXXZoxB9jCp"
+                      },
+                      {
+                        "label": "02. Gaelic Song - basse1-basse2",
+                        "playerLabel": "04-Gaelic song of the boatman - 02. Gaelic Song - basse1-basse2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=04-Gaelic%20song%20of%20the%20boatman",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1T4hPk-jMkqul-l32ekEqFj8672gvY6HR"
+                      },
+                      {
+                        "label": "03. Gaelic Song - soprane1-soprane2",
+                        "playerLabel": "04-Gaelic song of the boatman - 03. Gaelic Song - soprane1-soprane2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=04-Gaelic%20song%20of%20the%20boatman",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1OzK8E3TrV6ivgd9RmonwGPTD9j9XUMWw"
+                      },
+                      {
+                        "label": "04. Gaelic Song - tenor",
+                        "playerLabel": "04-Gaelic song of the boatman - 04. Gaelic Song - tenor",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=04-Gaelic%20song%20of%20the%20boatman",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1QKs95yJiAeKK230CPkBD7RVFst_yDoSB"
+                      },
+                      {
+                        "label": "05. Gaelic Song - tutti",
+                        "playerLabel": "04-Gaelic song of the boatman - 05. Gaelic Song - tutti",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=04-Gaelic%20song%20of%20the%20boatman",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1W4oYztX3w9Rypio6pdcBcFP51GPTEu1N"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "title": "01. Gaelic Song - alto1-alto2",
+                  "playerLabel": "04-Gaelic song of the boatman - 01. Gaelic Song - alto1-alto2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=04-Gaelic%20song%20of%20the%20boatman",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1tK0TnyXIOwQO_e1qaDEACZXXZoxB9jCp"
+                },
+                {
+                  "title": "02. Gaelic Song - basse1-basse2",
+                  "playerLabel": "04-Gaelic song of the boatman - 02. Gaelic Song - basse1-basse2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=04-Gaelic%20song%20of%20the%20boatman",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1T4hPk-jMkqul-l32ekEqFj8672gvY6HR"
+                },
+                {
+                  "title": "03. Gaelic Song - soprane1-soprane2",
+                  "playerLabel": "04-Gaelic song of the boatman - 03. Gaelic Song - soprane1-soprane2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=04-Gaelic%20song%20of%20the%20boatman",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1OzK8E3TrV6ivgd9RmonwGPTD9j9XUMWw"
+                },
+                {
+                  "title": "04. Gaelic Song - tenor",
+                  "playerLabel": "04-Gaelic song of the boatman - 04. Gaelic Song - tenor",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=04-Gaelic%20song%20of%20the%20boatman",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1QKs95yJiAeKK230CPkBD7RVFst_yDoSB"
+                },
+                {
+                  "title": "05. Gaelic Song - tutti",
+                  "playerLabel": "04-Gaelic song of the boatman - 05. Gaelic Song - tutti",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=04-Gaelic%20song%20of%20the%20boatman",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1W4oYztX3w9Rypio6pdcBcFP51GPTEu1N"
+                }
+              ]
+            }
+          },
+          {
+            "title": "05-Walking in the air",
+            "titleFooter": "6 Tracks",
+            "image": "https://via.placeholder.com/400x400/162447/ffffff?text=05-Walking%20in%20the%20air",
+            "imageFiller": "cover",
+            "action": "panel:data",
+            "data": {
+              "headline": "05-Walking in the air",
+              "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+              "template": {
+                "type": "default",
+                "layout": "0,0,12,1",
+                "color": "msx-black-soft",
+                "icon": "msx-white-soft:music-note"
+              },
+              "items": [
+                {
+                  "title": "▶ Play Full Album",
+                  "icon": "play-arrow",
+                  "color": "msx-white-soft",
+                  "action": "playlist:auto:0",
+                  "data": {
+                    "items": [
+                      {
+                        "label": "01. Walking In The Air - alto1-alto2",
+                        "playerLabel": "05-Walking in the air - 01. Walking In The Air - alto1-alto2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=05-Walking%20in%20the%20air",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1fdv_ou-hs1zv_MdpTbnIebBEy52h3_Ii"
+                      },
+                      {
+                        "label": "02. Walking In The Air - basse1-basse2",
+                        "playerLabel": "05-Walking in the air - 02. Walking In The Air - basse1-basse2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=05-Walking%20in%20the%20air",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1fuaQZY9vZT4Rq4_jocyLtD-6fdu35N8q"
+                      },
+                      {
+                        "label": "03. Walking In The Air - piano",
+                        "playerLabel": "05-Walking in the air - 03. Walking In The Air - piano",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=05-Walking%20in%20the%20air",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1Vsg7MQc0bXcBapRXd-3w_BAoYacXAtAi"
+                      },
+                      {
+                        "label": "04. Walking In The Air - soprane1-soprane2",
+                        "playerLabel": "05-Walking in the air - 04. Walking In The Air - soprane1-soprane2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=05-Walking%20in%20the%20air",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1YSvR5nzn_h_pHDMJOhueHfbH3m27I1qH"
+                      },
+                      {
+                        "label": "05. Walking In The Air - tenor",
+                        "playerLabel": "05-Walking in the air - 05. Walking In The Air - tenor",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=05-Walking%20in%20the%20air",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1MiTbVMLi2ebE9Js1BqYghcMljgENCllo"
+                      },
+                      {
+                        "label": "06. Walking In The Air - tutti",
+                        "playerLabel": "05-Walking in the air - 06. Walking In The Air - tutti",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=05-Walking%20in%20the%20air",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1s0Ihb2WzTe6PYa8YBuC1veEMUgW6Z-cz"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "title": "01. Walking In The Air - alto1-alto2",
+                  "playerLabel": "05-Walking in the air - 01. Walking In The Air - alto1-alto2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=05-Walking%20in%20the%20air",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1fdv_ou-hs1zv_MdpTbnIebBEy52h3_Ii"
+                },
+                {
+                  "title": "02. Walking In The Air - basse1-basse2",
+                  "playerLabel": "05-Walking in the air - 02. Walking In The Air - basse1-basse2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=05-Walking%20in%20the%20air",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1fuaQZY9vZT4Rq4_jocyLtD-6fdu35N8q"
+                },
+                {
+                  "title": "03. Walking In The Air - piano",
+                  "playerLabel": "05-Walking in the air - 03. Walking In The Air - piano",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=05-Walking%20in%20the%20air",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1Vsg7MQc0bXcBapRXd-3w_BAoYacXAtAi"
+                },
+                {
+                  "title": "04. Walking In The Air - soprane1-soprane2",
+                  "playerLabel": "05-Walking in the air - 04. Walking In The Air - soprane1-soprane2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=05-Walking%20in%20the%20air",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1YSvR5nzn_h_pHDMJOhueHfbH3m27I1qH"
+                },
+                {
+                  "title": "05. Walking In The Air - tenor",
+                  "playerLabel": "05-Walking in the air - 05. Walking In The Air - tenor",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=05-Walking%20in%20the%20air",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1MiTbVMLi2ebE9Js1BqYghcMljgENCllo"
+                },
+                {
+                  "title": "06. Walking In The Air - tutti",
+                  "playerLabel": "05-Walking in the air - 06. Walking In The Air - tutti",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=05-Walking%20in%20the%20air",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1s0Ihb2WzTe6PYa8YBuC1veEMUgW6Z-cz"
+                }
+              ]
+            }
+          },
+          {
+            "title": "06-Ding-a Ding-a Ding",
+            "titleFooter": "6 Tracks",
+            "image": "https://via.placeholder.com/400x400/162447/ffffff?text=06-Ding-a%20Ding-a%20Ding",
+            "imageFiller": "cover",
+            "action": "panel:data",
+            "data": {
+              "headline": "06-Ding-a Ding-a Ding",
+              "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+              "template": {
+                "type": "default",
+                "layout": "0,0,12,1",
+                "color": "msx-black-soft",
+                "icon": "msx-white-soft:music-note"
+              },
+              "items": [
+                {
+                  "title": "▶ Play Full Album",
+                  "icon": "play-arrow",
+                  "color": "msx-white-soft",
+                  "action": "playlist:auto:0",
+                  "data": {
+                    "items": [
+                      {
+                        "label": "01. DingaDingaDing - alto1-alto2",
+                        "playerLabel": "06-Ding-a Ding-a Ding - 01. DingaDingaDing - alto1-alto2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=06-Ding-a%20Ding-a%20Ding",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1yOkz3PpKzlwxh5dhaZIJG56FExxS2N6T"
+                      },
+                      {
+                        "label": "02. DingaDingaDing - basse1-basse2",
+                        "playerLabel": "06-Ding-a Ding-a Ding - 02. DingaDingaDing - basse1-basse2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=06-Ding-a%20Ding-a%20Ding",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1Z_Sx-_Qz4lY4tBYRJm01iAl2dTZR4-PX"
+                      },
+                      {
+                        "label": "03. DingaDingaDing - soprane1",
+                        "playerLabel": "06-Ding-a Ding-a Ding - 03. DingaDingaDing - soprane1",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=06-Ding-a%20Ding-a%20Ding",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1Nxy6VxdfIgmCuLfP-urRdAaj1rUNk2TU"
+                      },
+                      {
+                        "label": "04. DingaDingaDing - soprane2",
+                        "playerLabel": "06-Ding-a Ding-a Ding - 04. DingaDingaDing - soprane2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=06-Ding-a%20Ding-a%20Ding",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1oHDjsCAn3og3j57nxd_Ij0l6_4F1eWAW"
+                      },
+                      {
+                        "label": "05. DingaDingaDing - tenor",
+                        "playerLabel": "06-Ding-a Ding-a Ding - 05. DingaDingaDing - tenor",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=06-Ding-a%20Ding-a%20Ding",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1ot7dZxIRNDsctX58i06EcapfyE1IC7gJ"
+                      },
+                      {
+                        "label": "06. DingaDingaDing - tutti",
+                        "playerLabel": "06-Ding-a Ding-a Ding - 06. DingaDingaDing - tutti",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=06-Ding-a%20Ding-a%20Ding",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1tmu77B6ilmGeQi1M1ZwpKmzIOcnwWYrk"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "title": "01. DingaDingaDing - alto1-alto2",
+                  "playerLabel": "06-Ding-a Ding-a Ding - 01. DingaDingaDing - alto1-alto2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=06-Ding-a%20Ding-a%20Ding",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1yOkz3PpKzlwxh5dhaZIJG56FExxS2N6T"
+                },
+                {
+                  "title": "02. DingaDingaDing - basse1-basse2",
+                  "playerLabel": "06-Ding-a Ding-a Ding - 02. DingaDingaDing - basse1-basse2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=06-Ding-a%20Ding-a%20Ding",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1Z_Sx-_Qz4lY4tBYRJm01iAl2dTZR4-PX"
+                },
+                {
+                  "title": "03. DingaDingaDing - soprane1",
+                  "playerLabel": "06-Ding-a Ding-a Ding - 03. DingaDingaDing - soprane1",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=06-Ding-a%20Ding-a%20Ding",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1Nxy6VxdfIgmCuLfP-urRdAaj1rUNk2TU"
+                },
+                {
+                  "title": "04. DingaDingaDing - soprane2",
+                  "playerLabel": "06-Ding-a Ding-a Ding - 04. DingaDingaDing - soprane2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=06-Ding-a%20Ding-a%20Ding",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1oHDjsCAn3og3j57nxd_Ij0l6_4F1eWAW"
+                },
+                {
+                  "title": "05. DingaDingaDing - tenor",
+                  "playerLabel": "06-Ding-a Ding-a Ding - 05. DingaDingaDing - tenor",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=06-Ding-a%20Ding-a%20Ding",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1ot7dZxIRNDsctX58i06EcapfyE1IC7gJ"
+                },
+                {
+                  "title": "06. DingaDingaDing - tutti",
+                  "playerLabel": "06-Ding-a Ding-a Ding - 06. DingaDingaDing - tutti",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=06-Ding-a%20Ding-a%20Ding",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1tmu77B6ilmGeQi1M1ZwpKmzIOcnwWYrk"
+                }
+              ]
+            }
+          },
+          {
+            "title": "07-Noël de Lanaro",
+            "titleFooter": "5 Tracks",
+            "image": "https://via.placeholder.com/400x400/162447/ffffff?text=07-No%C3%ABl%20de%20Lanaro",
+            "imageFiller": "cover",
+            "action": "panel:data",
+            "data": {
+              "headline": "07-Noël de Lanaro",
+              "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+              "template": {
+                "type": "default",
+                "layout": "0,0,12,1",
+                "color": "msx-black-soft",
+                "icon": "msx-white-soft:music-note"
+              },
+              "items": [
+                {
+                  "title": "▶ Play Full Album",
+                  "icon": "play-arrow",
+                  "color": "msx-white-soft",
+                  "action": "playlist:auto:0",
+                  "data": {
+                    "items": [
+                      {
+                        "label": "01. noellanaro-alto1-alto2",
+                        "playerLabel": "07-Noël de Lanaro - 01. noellanaro-alto1-alto2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=07-No%C3%ABl%20de%20Lanaro",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=146VJWUG8t5lg6yiMUre23_--G02pAN56"
+                      },
+                      {
+                        "label": "02. noellanaro-basse1-basse2",
+                        "playerLabel": "07-Noël de Lanaro - 02. noellanaro-basse1-basse2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=07-No%C3%ABl%20de%20Lanaro",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1CINeXhyyAEHT1PtZtyQIJSiQFz5l9lWj"
+                      },
+                      {
+                        "label": "03. noellanaro-soprane1-soprane2",
+                        "playerLabel": "07-Noël de Lanaro - 03. noellanaro-soprane1-soprane2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=07-No%C3%ABl%20de%20Lanaro",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1jMyMJp94RFdJZGZ2QISG2k2gOosBttxe"
+                      },
+                      {
+                        "label": "04. noellanaro-tenor",
+                        "playerLabel": "07-Noël de Lanaro - 04. noellanaro-tenor",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=07-No%C3%ABl%20de%20Lanaro",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=16fUcpsMQwUaHbHnvMda7HN7k82bcQ-kn"
+                      },
+                      {
+                        "label": "05. noellanaro-tutti",
+                        "playerLabel": "07-Noël de Lanaro - 05. noellanaro-tutti",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=07-No%C3%ABl%20de%20Lanaro",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1w36QJ8UjZkPUugzzLNToYJwp55PwxDp_"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "title": "01. noellanaro-alto1-alto2",
+                  "playerLabel": "07-Noël de Lanaro - 01. noellanaro-alto1-alto2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=07-No%C3%ABl%20de%20Lanaro",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=146VJWUG8t5lg6yiMUre23_--G02pAN56"
+                },
+                {
+                  "title": "02. noellanaro-basse1-basse2",
+                  "playerLabel": "07-Noël de Lanaro - 02. noellanaro-basse1-basse2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=07-No%C3%ABl%20de%20Lanaro",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1CINeXhyyAEHT1PtZtyQIJSiQFz5l9lWj"
+                },
+                {
+                  "title": "03. noellanaro-soprane1-soprane2",
+                  "playerLabel": "07-Noël de Lanaro - 03. noellanaro-soprane1-soprane2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=07-No%C3%ABl%20de%20Lanaro",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1jMyMJp94RFdJZGZ2QISG2k2gOosBttxe"
+                },
+                {
+                  "title": "04. noellanaro-tenor",
+                  "playerLabel": "07-Noël de Lanaro - 04. noellanaro-tenor",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=07-No%C3%ABl%20de%20Lanaro",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=16fUcpsMQwUaHbHnvMda7HN7k82bcQ-kn"
+                },
+                {
+                  "title": "05. noellanaro-tutti",
+                  "playerLabel": "07-Noël de Lanaro - 05. noellanaro-tutti",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=07-No%C3%ABl%20de%20Lanaro",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1w36QJ8UjZkPUugzzLNToYJwp55PwxDp_"
+                }
+              ]
+            }
+          },
+          {
+            "title": "08-Carol of the bells",
+            "titleFooter": "5 Tracks",
+            "image": "https://via.placeholder.com/400x400/162447/ffffff?text=08-Carol%20of%20the%20bells",
+            "imageFiller": "cover",
+            "action": "panel:data",
+            "data": {
+              "headline": "08-Carol of the bells",
+              "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+              "template": {
+                "type": "default",
+                "layout": "0,0,12,1",
+                "color": "msx-black-soft",
+                "icon": "msx-white-soft:music-note"
+              },
+              "items": [
+                {
+                  "title": "▶ Play Full Album",
+                  "icon": "play-arrow",
+                  "color": "msx-white-soft",
+                  "action": "playlist:auto:0",
+                  "data": {
+                    "items": [
+                      {
+                        "label": "01. Carol of the Bells - alto1-alto2",
+                        "playerLabel": "08-Carol of the bells - 01. Carol of the Bells - alto1-alto2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=08-Carol%20of%20the%20bells",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1TYCyNDnpVZSRaUad_YIjukPJ5znRq9yG"
+                      },
+                      {
+                        "label": "02. Carol of the Bells - basse1-basse2",
+                        "playerLabel": "08-Carol of the bells - 02. Carol of the Bells - basse1-basse2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=08-Carol%20of%20the%20bells",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1OiaPlj7nI3gUEZReifZrRqeOpdzfI8xX"
+                      },
+                      {
+                        "label": "03. Carol of the Bells - soprane1-soprane2",
+                        "playerLabel": "08-Carol of the bells - 03. Carol of the Bells - soprane1-soprane2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=08-Carol%20of%20the%20bells",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1qBuOkkvqc8dQhytWMv0QtDcFl7hsJfjF"
+                      },
+                      {
+                        "label": "04. Carol of the Bells - tenor",
+                        "playerLabel": "08-Carol of the bells - 04. Carol of the Bells - tenor",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=08-Carol%20of%20the%20bells",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1z1-jkzG9m4wcD-gZfQDFfwjGBgXLSHRv"
+                      },
+                      {
+                        "label": "05. Carol of the Bells - tutti",
+                        "playerLabel": "08-Carol of the bells - 05. Carol of the Bells - tutti",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=08-Carol%20of%20the%20bells",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=14LU4OiPFUTDhK05RHVCAjOP9qRNxziI9"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "title": "01. Carol of the Bells - alto1-alto2",
+                  "playerLabel": "08-Carol of the bells - 01. Carol of the Bells - alto1-alto2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=08-Carol%20of%20the%20bells",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1TYCyNDnpVZSRaUad_YIjukPJ5znRq9yG"
+                },
+                {
+                  "title": "02. Carol of the Bells - basse1-basse2",
+                  "playerLabel": "08-Carol of the bells - 02. Carol of the Bells - basse1-basse2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=08-Carol%20of%20the%20bells",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1OiaPlj7nI3gUEZReifZrRqeOpdzfI8xX"
+                },
+                {
+                  "title": "03. Carol of the Bells - soprane1-soprane2",
+                  "playerLabel": "08-Carol of the bells - 03. Carol of the Bells - soprane1-soprane2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=08-Carol%20of%20the%20bells",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1qBuOkkvqc8dQhytWMv0QtDcFl7hsJfjF"
+                },
+                {
+                  "title": "04. Carol of the Bells - tenor",
+                  "playerLabel": "08-Carol of the bells - 04. Carol of the Bells - tenor",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=08-Carol%20of%20the%20bells",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1z1-jkzG9m4wcD-gZfQDFfwjGBgXLSHRv"
+                },
+                {
+                  "title": "05. Carol of the Bells - tutti",
+                  "playerLabel": "08-Carol of the bells - 05. Carol of the Bells - tutti",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=08-Carol%20of%20the%20bells",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=14LU4OiPFUTDhK05RHVCAjOP9qRNxziI9"
+                }
+              ]
+            }
+          },
+          {
+            "title": "09-Last Christmas",
+            "titleFooter": "10 Tracks",
+            "image": "https://via.placeholder.com/400x400/162447/ffffff?text=09-Last%20Christmas",
+            "imageFiller": "cover",
+            "action": "panel:data",
+            "data": {
+              "headline": "09-Last Christmas",
+              "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+              "template": {
+                "type": "default",
+                "layout": "0,0,12,1",
+                "color": "msx-black-soft",
+                "icon": "msx-white-soft:music-note"
+              },
+              "items": [
+                {
+                  "title": "▶ Play Full Album",
+                  "icon": "play-arrow",
+                  "color": "msx-white-soft",
+                  "action": "playlist:auto:0",
+                  "data": {
+                    "items": [
+                      {
+                        "label": "01. Last Christmas - alto1-alto2",
+                        "playerLabel": "09-Last Christmas - 01. Last Christmas - alto1-alto2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=09-Last%20Christmas",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1lXMaKQn7SWXZSsHv_By_gkYo_KXystEW"
+                      },
+                      {
+                        "label": "02. Last Christmas - basse1-basse2",
+                        "playerLabel": "09-Last Christmas - 02. Last Christmas - basse1-basse2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=09-Last%20Christmas",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1e6eg_veKIkP07UWXpyjBsxl-f6wU_K4K"
+                      },
+                      {
+                        "label": "03. Last Christmas - karaoke chorale",
+                        "playerLabel": "09-Last Christmas - 03. Last Christmas - karaoke chorale",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=09-Last%20Christmas",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1B0dQHRYh8_zPU9RWWGb4AU9eTk271YJo"
+                      },
+                      {
+                        "label": "04. Last Christmas - piano+solo",
+                        "playerLabel": "09-Last Christmas - 04. Last Christmas - piano+solo",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=09-Last%20Christmas",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1eRZe5v9VyoQe71uKwSZ5XSos_yGiVppE"
+                      },
+                      {
+                        "label": "05. Last Christmas - piano",
+                        "playerLabel": "09-Last Christmas - 05. Last Christmas - piano",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=09-Last%20Christmas",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1IJbdSyEQJL-ET7z5YSjsrnwy5E3Imcuu"
+                      },
+                      {
+                        "label": "06. Last Christmas - solo+piano",
+                        "playerLabel": "09-Last Christmas - 06. Last Christmas - solo+piano",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=09-Last%20Christmas",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1lgoiVEZqfAsSoSUP9sT7UGiTtEkiMuyW"
+                      },
+                      {
+                        "label": "07. Last Christmas - solo",
+                        "playerLabel": "09-Last Christmas - 07. Last Christmas - solo",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=09-Last%20Christmas",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1Gi4OsFlhxd1G26dqI_wb9_R1m8qyPoLg"
+                      },
+                      {
+                        "label": "08. Last Christmas - soprane1-soprane2",
+                        "playerLabel": "09-Last Christmas - 08. Last Christmas - soprane1-soprane2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=09-Last%20Christmas",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1j6iTWNEJD4_wXJbsi2ZZWjixU_6LMubN"
+                      },
+                      {
+                        "label": "09. Last Christmas - tenor",
+                        "playerLabel": "09-Last Christmas - 09. Last Christmas - tenor",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=09-Last%20Christmas",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1zRJ2FCPlflYksmzJSlzfAaPrVxKu-KvN"
+                      },
+                      {
+                        "label": "10. Last Christmas - tutti",
+                        "playerLabel": "09-Last Christmas - 10. Last Christmas - tutti",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=09-Last%20Christmas",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1LsOBC_4Bf2Aps3VPKlQBeiwWia8Sk6KH"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "title": "01. Last Christmas - alto1-alto2",
+                  "playerLabel": "09-Last Christmas - 01. Last Christmas - alto1-alto2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=09-Last%20Christmas",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1lXMaKQn7SWXZSsHv_By_gkYo_KXystEW"
+                },
+                {
+                  "title": "02. Last Christmas - basse1-basse2",
+                  "playerLabel": "09-Last Christmas - 02. Last Christmas - basse1-basse2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=09-Last%20Christmas",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1e6eg_veKIkP07UWXpyjBsxl-f6wU_K4K"
+                },
+                {
+                  "title": "03. Last Christmas - karaoke chorale",
+                  "playerLabel": "09-Last Christmas - 03. Last Christmas - karaoke chorale",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=09-Last%20Christmas",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1B0dQHRYh8_zPU9RWWGb4AU9eTk271YJo"
+                },
+                {
+                  "title": "04. Last Christmas - piano+solo",
+                  "playerLabel": "09-Last Christmas - 04. Last Christmas - piano+solo",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=09-Last%20Christmas",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1eRZe5v9VyoQe71uKwSZ5XSos_yGiVppE"
+                },
+                {
+                  "title": "05. Last Christmas - piano",
+                  "playerLabel": "09-Last Christmas - 05. Last Christmas - piano",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=09-Last%20Christmas",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1IJbdSyEQJL-ET7z5YSjsrnwy5E3Imcuu"
+                },
+                {
+                  "title": "06. Last Christmas - solo+piano",
+                  "playerLabel": "09-Last Christmas - 06. Last Christmas - solo+piano",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=09-Last%20Christmas",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1lgoiVEZqfAsSoSUP9sT7UGiTtEkiMuyW"
+                },
+                {
+                  "title": "07. Last Christmas - solo",
+                  "playerLabel": "09-Last Christmas - 07. Last Christmas - solo",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=09-Last%20Christmas",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1Gi4OsFlhxd1G26dqI_wb9_R1m8qyPoLg"
+                },
+                {
+                  "title": "08. Last Christmas - soprane1-soprane2",
+                  "playerLabel": "09-Last Christmas - 08. Last Christmas - soprane1-soprane2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=09-Last%20Christmas",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1j6iTWNEJD4_wXJbsi2ZZWjixU_6LMubN"
+                },
+                {
+                  "title": "09. Last Christmas - tenor",
+                  "playerLabel": "09-Last Christmas - 09. Last Christmas - tenor",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=09-Last%20Christmas",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1zRJ2FCPlflYksmzJSlzfAaPrVxKu-KvN"
+                },
+                {
+                  "title": "10. Last Christmas - tutti",
+                  "playerLabel": "09-Last Christmas - 10. Last Christmas - tutti",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=09-Last%20Christmas",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1LsOBC_4Bf2Aps3VPKlQBeiwWia8Sk6KH"
+                }
+              ]
+            }
+          },
+          {
+            "title": "10-Jul Jul",
+            "titleFooter": "8 Tracks",
+            "image": "https://via.placeholder.com/400x400/162447/ffffff?text=10-Jul%20Jul",
+            "imageFiller": "cover",
+            "action": "panel:data",
+            "data": {
+              "headline": "10-Jul Jul",
+              "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+              "template": {
+                "type": "default",
+                "layout": "0,0,12,1",
+                "color": "msx-black-soft",
+                "icon": "msx-white-soft:music-note"
+              },
+              "items": [
+                {
+                  "title": "▶ Play Full Album",
+                  "icon": "play-arrow",
+                  "color": "msx-white-soft",
+                  "action": "playlist:auto:0",
+                  "data": {
+                    "items": [
+                      {
+                        "label": "01. Jul Jul - Echo de Spy 2024 - tutti",
+                        "playerLabel": "10-Jul Jul - 01. Jul Jul - Echo de Spy 2024 - tutti",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=10-Jul%20Jul",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=14AbBvPldAhUIilwfZyaAnJ239wBiNOHf"
+                      },
+                      {
+                        "label": "02. Jul Jul - Jamulus Xmas Carol Night 2020 - tutti",
+                        "playerLabel": "10-Jul Jul - 02. Jul Jul - Jamulus Xmas Carol Night 2020 - tutti",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=10-Jul%20Jul",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1AcvyqUY0aUvFem7_Jbb3xhygFP5Sn98c"
+                      },
+                      {
+                        "label": "03. Jul Jul - Swedish pronounciation - tutti",
+                        "playerLabel": "10-Jul Jul - 03. Jul Jul - Swedish pronounciation - tutti",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=10-Jul%20Jul",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1TDlsw_I49QtQly9oxKwBBq5iIqqR3mw6"
+                      },
+                      {
+                        "label": "04. JulJul - alto1-alto2",
+                        "playerLabel": "10-Jul Jul - 04. JulJul - alto1-alto2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=10-Jul%20Jul",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1Cfv0-furzjM16rUlTz85_ZVXfnWLK55V"
+                      },
+                      {
+                        "label": "05. JulJul - basse1-basse2",
+                        "playerLabel": "10-Jul Jul - 05. JulJul - basse1-basse2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=10-Jul%20Jul",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=163knBNv_uvlqNpuH6E1IITUIliUXfyBJ"
+                      },
+                      {
+                        "label": "06. JulJul - soprane1-soprane2",
+                        "playerLabel": "10-Jul Jul - 06. JulJul - soprane1-soprane2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=10-Jul%20Jul",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1v6E_E6UCFlHOtDAeAX5f9bFMChSUS5rN"
+                      },
+                      {
+                        "label": "07. JulJul - tenor",
+                        "playerLabel": "10-Jul Jul - 07. JulJul - tenor",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=10-Jul%20Jul",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1EJvFjmguEzi9xdOZBXNGKadj_I6N-hCe"
+                      },
+                      {
+                        "label": "08. JulJul - tutti",
+                        "playerLabel": "10-Jul Jul - 08. JulJul - tutti",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=10-Jul%20Jul",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1Z7oN_QXOVoekh-i8KuLstMNhqJBzRf5S"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "title": "01. Jul Jul - Echo de Spy 2024 - tutti",
+                  "playerLabel": "10-Jul Jul - 01. Jul Jul - Echo de Spy 2024 - tutti",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=10-Jul%20Jul",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=14AbBvPldAhUIilwfZyaAnJ239wBiNOHf"
+                },
+                {
+                  "title": "02. Jul Jul - Jamulus Xmas Carol Night 2020 - tutti",
+                  "playerLabel": "10-Jul Jul - 02. Jul Jul - Jamulus Xmas Carol Night 2020 - tutti",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=10-Jul%20Jul",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1AcvyqUY0aUvFem7_Jbb3xhygFP5Sn98c"
+                },
+                {
+                  "title": "03. Jul Jul - Swedish pronounciation - tutti",
+                  "playerLabel": "10-Jul Jul - 03. Jul Jul - Swedish pronounciation - tutti",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=10-Jul%20Jul",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1TDlsw_I49QtQly9oxKwBBq5iIqqR3mw6"
+                },
+                {
+                  "title": "04. JulJul - alto1-alto2",
+                  "playerLabel": "10-Jul Jul - 04. JulJul - alto1-alto2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=10-Jul%20Jul",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1Cfv0-furzjM16rUlTz85_ZVXfnWLK55V"
+                },
+                {
+                  "title": "05. JulJul - basse1-basse2",
+                  "playerLabel": "10-Jul Jul - 05. JulJul - basse1-basse2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=10-Jul%20Jul",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=163knBNv_uvlqNpuH6E1IITUIliUXfyBJ"
+                },
+                {
+                  "title": "06. JulJul - soprane1-soprane2",
+                  "playerLabel": "10-Jul Jul - 06. JulJul - soprane1-soprane2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=10-Jul%20Jul",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1v6E_E6UCFlHOtDAeAX5f9bFMChSUS5rN"
+                },
+                {
+                  "title": "07. JulJul - tenor",
+                  "playerLabel": "10-Jul Jul - 07. JulJul - tenor",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=10-Jul%20Jul",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1EJvFjmguEzi9xdOZBXNGKadj_I6N-hCe"
+                },
+                {
+                  "title": "08. JulJul - tutti",
+                  "playerLabel": "10-Jul Jul - 08. JulJul - tutti",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=10-Jul%20Jul",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1Z7oN_QXOVoekh-i8KuLstMNhqJBzRf5S"
+                }
+              ]
+            }
+          },
+          {
+            "title": "11-Deck the hall",
+            "titleFooter": "5 Tracks",
+            "image": "https://via.placeholder.com/400x400/162447/ffffff?text=11-Deck%20the%20hall",
+            "imageFiller": "cover",
+            "action": "panel:data",
+            "data": {
+              "headline": "11-Deck the hall",
+              "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+              "template": {
+                "type": "default",
+                "layout": "0,0,12,1",
+                "color": "msx-black-soft",
+                "icon": "msx-white-soft:music-note"
+              },
+              "items": [
+                {
+                  "title": "▶ Play Full Album",
+                  "icon": "play-arrow",
+                  "color": "msx-white-soft",
+                  "action": "playlist:auto:0",
+                  "data": {
+                    "items": [
+                      {
+                        "label": "01. deckthehall-fr-alto1-alto2",
+                        "playerLabel": "11-Deck the hall - 01. deckthehall-fr-alto1-alto2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=11-Deck%20the%20hall",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1UaOSugRlTHQ1VX0eeIUzOS9_Z0mOdI3h"
+                      },
+                      {
+                        "label": "02. deckthehall-fr-basse1-basse2",
+                        "playerLabel": "11-Deck the hall - 02. deckthehall-fr-basse1-basse2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=11-Deck%20the%20hall",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1wwq6nnD3OgIhnTDIMxwSbtbDCu9MWX0F"
+                      },
+                      {
+                        "label": "03. deckthehall-fr-soprane1-soprane2",
+                        "playerLabel": "11-Deck the hall - 03. deckthehall-fr-soprane1-soprane2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=11-Deck%20the%20hall",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1h8ukqoXZC48TKSXmo1Fr9R1eIMXVPWqV"
+                      },
+                      {
+                        "label": "04. deckthehall-fr-tutti",
+                        "playerLabel": "11-Deck the hall - 04. deckthehall-fr-tutti",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=11-Deck%20the%20hall",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1btvvdGiP5X2pVI2VnbjE3AaPpPvE7VrD"
+                      },
+                      {
+                        "label": "05. deckthehall-tenor",
+                        "playerLabel": "11-Deck the hall - 05. deckthehall-tenor",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=11-Deck%20the%20hall",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1t3dXf37BHVR4PqVnIW8le-JOwioUSsLZ"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "title": "01. deckthehall-fr-alto1-alto2",
+                  "playerLabel": "11-Deck the hall - 01. deckthehall-fr-alto1-alto2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=11-Deck%20the%20hall",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1UaOSugRlTHQ1VX0eeIUzOS9_Z0mOdI3h"
+                },
+                {
+                  "title": "02. deckthehall-fr-basse1-basse2",
+                  "playerLabel": "11-Deck the hall - 02. deckthehall-fr-basse1-basse2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=11-Deck%20the%20hall",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1wwq6nnD3OgIhnTDIMxwSbtbDCu9MWX0F"
+                },
+                {
+                  "title": "03. deckthehall-fr-soprane1-soprane2",
+                  "playerLabel": "11-Deck the hall - 03. deckthehall-fr-soprane1-soprane2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=11-Deck%20the%20hall",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1h8ukqoXZC48TKSXmo1Fr9R1eIMXVPWqV"
+                },
+                {
+                  "title": "04. deckthehall-fr-tutti",
+                  "playerLabel": "11-Deck the hall - 04. deckthehall-fr-tutti",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=11-Deck%20the%20hall",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1btvvdGiP5X2pVI2VnbjE3AaPpPvE7VrD"
+                },
+                {
+                  "title": "05. deckthehall-tenor",
+                  "playerLabel": "11-Deck the hall - 05. deckthehall-tenor",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=11-Deck%20the%20hall",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1t3dXf37BHVR4PqVnIW8le-JOwioUSsLZ"
+                }
+              ]
+            }
+          },
+          {
+            "title": "archive",
+            "titleFooter": "1 Tracks",
+            "image": "https://via.placeholder.com/400x400/162447/ffffff?text=archive",
+            "imageFiller": "cover",
+            "action": "panel:data",
+            "data": {
+              "headline": "archive",
+              "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+              "template": {
+                "type": "default",
+                "layout": "0,0,12,1",
+                "color": "msx-black-soft",
+                "icon": "msx-white-soft:music-note"
+              },
+              "items": [
+                {
+                  "title": "▶ Play Full Album",
+                  "icon": "play-arrow",
+                  "color": "msx-white-soft",
+                  "action": "playlist:auto:0",
+                  "data": {
+                    "items": [
+                      {
+                        "label": "01. The wild rover - accompagnement",
+                        "playerLabel": "archive - 01. The wild rover - accompagnement",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=archive",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1lgaX9UkLjwVa0IYRlMVRj8NhAhfbw9z7"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "title": "01. The wild rover - accompagnement",
+                  "playerLabel": "archive - 01. The wild rover - accompagnement",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=archive",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1lgaX9UkLjwVa0IYRlMVRj8NhAhfbw9z7"
+                }
+              ]
+            }
+          },
+          {
+            "title": "JulJul-loulou",
+            "titleFooter": "5 Tracks",
+            "image": "https://via.placeholder.com/400x400/162447/ffffff?text=JulJul-loulou",
+            "imageFiller": "cover",
+            "action": "panel:data",
+            "data": {
+              "headline": "JulJul-loulou",
+              "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+              "template": {
+                "type": "default",
+                "layout": "0,0,12,1",
+                "color": "msx-black-soft",
+                "icon": "msx-white-soft:music-note"
+              },
+              "items": [
+                {
+                  "title": "▶ Play Full Album",
+                  "icon": "play-arrow",
+                  "color": "msx-white-soft",
+                  "action": "playlist:auto:0",
+                  "data": {
+                    "items": [
+                      {
+                        "label": "01. juljul-lou-alto1-alto2",
+                        "playerLabel": "JulJul-loulou - 01. juljul-lou-alto1-alto2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=JulJul-loulou",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1CE-TrveQ0eefrGlrZZ_suqErSgDWe8cG"
+                      },
+                      {
+                        "label": "02. juljul-lou-basse1-basse2",
+                        "playerLabel": "JulJul-loulou - 02. juljul-lou-basse1-basse2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=JulJul-loulou",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1zqVoFfY2qPd9Wb7QS4BUgtbxPIEFNKAq"
+                      },
+                      {
+                        "label": "03. juljul-lou-soprane1-soprane2",
+                        "playerLabel": "JulJul-loulou - 03. juljul-lou-soprane1-soprane2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=JulJul-loulou",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1ZRvmfOWvh8mIipz2ywEV0tWw9ibuxrMw"
+                      },
+                      {
+                        "label": "04. juljul-lou-tenor",
+                        "playerLabel": "JulJul-loulou - 04. juljul-lou-tenor",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=JulJul-loulou",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1gqcVL6879QQpW4NmS-zYF5GcHM554cg7"
+                      },
+                      {
+                        "label": "05. juljul-lou-tutti",
+                        "playerLabel": "JulJul-loulou - 05. juljul-lou-tutti",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=JulJul-loulou",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1dxRKKCHXBG7hlmmUcFU4gI4DkLXrCZ7Y"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "title": "01. juljul-lou-alto1-alto2",
+                  "playerLabel": "JulJul-loulou - 01. juljul-lou-alto1-alto2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=JulJul-loulou",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1CE-TrveQ0eefrGlrZZ_suqErSgDWe8cG"
+                },
+                {
+                  "title": "02. juljul-lou-basse1-basse2",
+                  "playerLabel": "JulJul-loulou - 02. juljul-lou-basse1-basse2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=JulJul-loulou",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1zqVoFfY2qPd9Wb7QS4BUgtbxPIEFNKAq"
+                },
+                {
+                  "title": "03. juljul-lou-soprane1-soprane2",
+                  "playerLabel": "JulJul-loulou - 03. juljul-lou-soprane1-soprane2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=JulJul-loulou",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1ZRvmfOWvh8mIipz2ywEV0tWw9ibuxrMw"
+                },
+                {
+                  "title": "04. juljul-lou-tenor",
+                  "playerLabel": "JulJul-loulou - 04. juljul-lou-tenor",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=JulJul-loulou",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1gqcVL6879QQpW4NmS-zYF5GcHM554cg7"
+                },
+                {
+                  "title": "05. juljul-lou-tutti",
+                  "playerLabel": "JulJul-loulou - 05. juljul-lou-tutti",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=JulJul-loulou",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1dxRKKCHXBG7hlmmUcFU4gI4DkLXrCZ7Y"
+                }
+              ]
+            }
+          },
+          {
+            "title": "musicXML",
+            "titleFooter": "1 Tracks",
+            "image": "https://via.placeholder.com/400x400/162447/ffffff?text=musicXML",
+            "imageFiller": "cover",
+            "action": "panel:data",
+            "data": {
+              "headline": "musicXML",
+              "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+              "template": {
+                "type": "default",
+                "layout": "0,0,12,1",
+                "color": "msx-black-soft",
+                "icon": "msx-white-soft:music-note"
+              },
+              "items": [
+                {
+                  "title": "▶ Play Full Album",
+                  "icon": "play-arrow",
+                  "color": "msx-white-soft",
+                  "action": "playlist:auto:0",
+                  "data": {
+                    "items": [
+                      {
+                        "label": "01. RockyRoadToDublin V71-PianoT80",
+                        "playerLabel": "musicXML - 01. RockyRoadToDublin V71-PianoT80",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=musicXML",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=15v17WgG0Hy6ATB8yVqqfRi0TDuI7xQo-"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "title": "01. RockyRoadToDublin V71-PianoT80",
+                  "playerLabel": "musicXML - 01. RockyRoadToDublin V71-PianoT80",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=musicXML",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=15v17WgG0Hy6ATB8yVqqfRi0TDuI7xQo-"
+                }
+              ]
+            }
+          },
+          {
+            "title": "musicXML",
+            "titleFooter": "1 Tracks",
+            "image": "https://via.placeholder.com/400x400/162447/ffffff?text=musicXML",
+            "imageFiller": "cover",
+            "action": "panel:data",
+            "data": {
+              "headline": "musicXML",
+              "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+              "template": {
+                "type": "default",
+                "layout": "0,0,12,1",
+                "color": "msx-black-soft",
+                "icon": "msx-white-soft:music-note"
+              },
+              "items": [
+                {
+                  "title": "▶ Play Full Album",
+                  "icon": "play-arrow",
+                  "color": "msx-white-soft",
+                  "action": "playlist:auto:0",
+                  "data": {
+                    "items": [
+                      {
+                        "label": "01. TheWildRover_handclap",
+                        "playerLabel": "musicXML - 01. TheWildRover_handclap",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=musicXML",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1L73wOAkZnnbKLE7dYw--RYpwzGfychql"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "title": "01. TheWildRover_handclap",
+                  "playerLabel": "musicXML - 01. TheWildRover_handclap",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=musicXML",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1L73wOAkZnnbKLE7dYw--RYpwzGfychql"
+                }
+              ]
+            }
+          },
+          {
+            "title": "Pulse T104",
+            "titleFooter": "9 Tracks",
+            "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T104",
+            "imageFiller": "cover",
+            "action": "panel:data",
+            "data": {
+              "headline": "Pulse T104",
+              "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+              "template": {
+                "type": "default",
+                "layout": "0,0,12,1",
+                "color": "msx-black-soft",
+                "icon": "msx-white-soft:music-note"
+              },
+              "items": [
+                {
+                  "title": "▶ Play Full Album",
+                  "icon": "play-arrow",
+                  "color": "msx-white-soft",
+                  "action": "playlist:auto:0",
+                  "data": {
+                    "items": [
+                      {
+                        "label": "01. Pulse - alto1",
+                        "playerLabel": "Pulse T104 - 01. Pulse - alto1",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T104",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1vyzCeJb8ZGwJU5xHrvJtwW-ZKSprzX5o"
+                      },
+                      {
+                        "label": "02. Pulse - alto2",
+                        "playerLabel": "Pulse T104 - 02. Pulse - alto2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T104",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1Y9eA9YxV9u7zyUdrZHcsuKo0Lpw6lNIY"
+                      },
+                      {
+                        "label": "03. Pulse - basse1",
+                        "playerLabel": "Pulse T104 - 03. Pulse - basse1",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T104",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=17C8KJ4S3CR1uG4-cNqn4zVp_VfeM_Et5"
+                      },
+                      {
+                        "label": "04. Pulse - basse2",
+                        "playerLabel": "Pulse T104 - 04. Pulse - basse2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T104",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1OSKvRDkoQGSS7wdi7tuPrxeIvvggkbra"
+                      },
+                      {
+                        "label": "05. Pulse - soprane1",
+                        "playerLabel": "Pulse T104 - 05. Pulse - soprane1",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T104",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1lP3T6nD3d5S52Od8GFFX_HyLrH9rO1cR"
+                      },
+                      {
+                        "label": "06. Pulse - soprane2",
+                        "playerLabel": "Pulse T104 - 06. Pulse - soprane2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T104",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1t_g4AF342PTkU6JTMcFKmEm70t-2qXU0"
+                      },
+                      {
+                        "label": "07. Pulse - tenor1",
+                        "playerLabel": "Pulse T104 - 07. Pulse - tenor1",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T104",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=19h7JVmuv98oLeETOZJRH_qqYmCV1yS4t"
+                      },
+                      {
+                        "label": "08. Pulse - tenor2",
+                        "playerLabel": "Pulse T104 - 08. Pulse - tenor2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T104",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1S6eRZOeFfbhkO-npdf-V28OnzWIOdi1b"
+                      },
+                      {
+                        "label": "09. Pulse - tutti",
+                        "playerLabel": "Pulse T104 - 09. Pulse - tutti",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T104",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1FT40FFiVeGa2r16AWYEWg7oFP-dc1Ux8"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "title": "01. Pulse - alto1",
+                  "playerLabel": "Pulse T104 - 01. Pulse - alto1",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T104",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1vyzCeJb8ZGwJU5xHrvJtwW-ZKSprzX5o"
+                },
+                {
+                  "title": "02. Pulse - alto2",
+                  "playerLabel": "Pulse T104 - 02. Pulse - alto2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T104",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1Y9eA9YxV9u7zyUdrZHcsuKo0Lpw6lNIY"
+                },
+                {
+                  "title": "03. Pulse - basse1",
+                  "playerLabel": "Pulse T104 - 03. Pulse - basse1",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T104",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=17C8KJ4S3CR1uG4-cNqn4zVp_VfeM_Et5"
+                },
+                {
+                  "title": "04. Pulse - basse2",
+                  "playerLabel": "Pulse T104 - 04. Pulse - basse2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T104",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1OSKvRDkoQGSS7wdi7tuPrxeIvvggkbra"
+                },
+                {
+                  "title": "05. Pulse - soprane1",
+                  "playerLabel": "Pulse T104 - 05. Pulse - soprane1",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T104",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1lP3T6nD3d5S52Od8GFFX_HyLrH9rO1cR"
+                },
+                {
+                  "title": "06. Pulse - soprane2",
+                  "playerLabel": "Pulse T104 - 06. Pulse - soprane2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T104",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1t_g4AF342PTkU6JTMcFKmEm70t-2qXU0"
+                },
+                {
+                  "title": "07. Pulse - tenor1",
+                  "playerLabel": "Pulse T104 - 07. Pulse - tenor1",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T104",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=19h7JVmuv98oLeETOZJRH_qqYmCV1yS4t"
+                },
+                {
+                  "title": "08. Pulse - tenor2",
+                  "playerLabel": "Pulse T104 - 08. Pulse - tenor2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T104",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1S6eRZOeFfbhkO-npdf-V28OnzWIOdi1b"
+                },
+                {
+                  "title": "09. Pulse - tutti",
+                  "playerLabel": "Pulse T104 - 09. Pulse - tutti",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T104",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1FT40FFiVeGa2r16AWYEWg7oFP-dc1Ux8"
+                }
+              ]
+            }
+          },
+          {
+            "title": "Pulse T84",
+            "titleFooter": "9 Tracks",
+            "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T84",
+            "imageFiller": "cover",
+            "action": "panel:data",
+            "data": {
+              "headline": "Pulse T84",
+              "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+              "template": {
+                "type": "default",
+                "layout": "0,0,12,1",
+                "color": "msx-black-soft",
+                "icon": "msx-white-soft:music-note"
+              },
+              "items": [
+                {
+                  "title": "▶ Play Full Album",
+                  "icon": "play-arrow",
+                  "color": "msx-white-soft",
+                  "action": "playlist:auto:0",
+                  "data": {
+                    "items": [
+                      {
+                        "label": "01. Pulse - alto1",
+                        "playerLabel": "Pulse T84 - 01. Pulse - alto1",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T84",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1GGncUSMeKtnVdQUCnO_RsTb4qp2KwJmV"
+                      },
+                      {
+                        "label": "02. Pulse - alto2",
+                        "playerLabel": "Pulse T84 - 02. Pulse - alto2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T84",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1QJCA6tMTOaUjtyMnzvva9guhFNv34G_K"
+                      },
+                      {
+                        "label": "03. Pulse - basse1",
+                        "playerLabel": "Pulse T84 - 03. Pulse - basse1",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T84",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1j1DgJW_juYZLG8qOI4Bl7xgmXvPz-cTF"
+                      },
+                      {
+                        "label": "04. Pulse - basse2",
+                        "playerLabel": "Pulse T84 - 04. Pulse - basse2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T84",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1u4UE08CxxRbZsDBnzGXY4f6_tTnlxFTt"
+                      },
+                      {
+                        "label": "05. Pulse - soprane1",
+                        "playerLabel": "Pulse T84 - 05. Pulse - soprane1",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T84",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1qpvG4S7Rug5uszlaA9hqj0mK9vm9pDHk"
+                      },
+                      {
+                        "label": "06. Pulse - soprane2",
+                        "playerLabel": "Pulse T84 - 06. Pulse - soprane2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T84",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1i4dSY9DZXpswvDyTwHpFPLSNXeAcw1DL"
+                      },
+                      {
+                        "label": "07. Pulse - tenor1",
+                        "playerLabel": "Pulse T84 - 07. Pulse - tenor1",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T84",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1iMubFHrXzeA7vQJphoVRmPyZbgkiV0z1"
+                      },
+                      {
+                        "label": "08. Pulse - tenor2",
+                        "playerLabel": "Pulse T84 - 08. Pulse - tenor2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T84",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1TXaRi4rTRgrSCpH1PhrQ1wuBpTYbjhdg"
+                      },
+                      {
+                        "label": "09. Pulse - tutti",
+                        "playerLabel": "Pulse T84 - 09. Pulse - tutti",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T84",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1OXYA02aiTg7lXKlvbXcBqLPUASL6uKzV"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "title": "01. Pulse - alto1",
+                  "playerLabel": "Pulse T84 - 01. Pulse - alto1",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T84",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1GGncUSMeKtnVdQUCnO_RsTb4qp2KwJmV"
+                },
+                {
+                  "title": "02. Pulse - alto2",
+                  "playerLabel": "Pulse T84 - 02. Pulse - alto2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T84",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1QJCA6tMTOaUjtyMnzvva9guhFNv34G_K"
+                },
+                {
+                  "title": "03. Pulse - basse1",
+                  "playerLabel": "Pulse T84 - 03. Pulse - basse1",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T84",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1j1DgJW_juYZLG8qOI4Bl7xgmXvPz-cTF"
+                },
+                {
+                  "title": "04. Pulse - basse2",
+                  "playerLabel": "Pulse T84 - 04. Pulse - basse2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T84",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1u4UE08CxxRbZsDBnzGXY4f6_tTnlxFTt"
+                },
+                {
+                  "title": "05. Pulse - soprane1",
+                  "playerLabel": "Pulse T84 - 05. Pulse - soprane1",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T84",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1qpvG4S7Rug5uszlaA9hqj0mK9vm9pDHk"
+                },
+                {
+                  "title": "06. Pulse - soprane2",
+                  "playerLabel": "Pulse T84 - 06. Pulse - soprane2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T84",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1i4dSY9DZXpswvDyTwHpFPLSNXeAcw1DL"
+                },
+                {
+                  "title": "07. Pulse - tenor1",
+                  "playerLabel": "Pulse T84 - 07. Pulse - tenor1",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T84",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1iMubFHrXzeA7vQJphoVRmPyZbgkiV0z1"
+                },
+                {
+                  "title": "08. Pulse - tenor2",
+                  "playerLabel": "Pulse T84 - 08. Pulse - tenor2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T84",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1TXaRi4rTRgrSCpH1PhrQ1wuBpTYbjhdg"
+                },
+                {
+                  "title": "09. Pulse - tutti",
+                  "playerLabel": "Pulse T84 - 09. Pulse - tutti",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T84",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1OXYA02aiTg7lXKlvbXcBqLPUASL6uKzV"
+                }
+              ]
+            }
+          },
+          {
+            "title": "Pulse T94",
+            "titleFooter": "9 Tracks",
+            "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T94",
+            "imageFiller": "cover",
+            "action": "panel:data",
+            "data": {
+              "headline": "Pulse T94",
+              "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+              "template": {
+                "type": "default",
+                "layout": "0,0,12,1",
+                "color": "msx-black-soft",
+                "icon": "msx-white-soft:music-note"
+              },
+              "items": [
+                {
+                  "title": "▶ Play Full Album",
+                  "icon": "play-arrow",
+                  "color": "msx-white-soft",
+                  "action": "playlist:auto:0",
+                  "data": {
+                    "items": [
+                      {
+                        "label": "01. Pulse - alto1",
+                        "playerLabel": "Pulse T94 - 01. Pulse - alto1",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T94",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1JsQKgSzEipSpRWmXbGJBa2SqHIKKDR8x"
+                      },
+                      {
+                        "label": "02. Pulse - alto2",
+                        "playerLabel": "Pulse T94 - 02. Pulse - alto2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T94",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=15oKi529C-G4PKD62PWbWWPy8E8YzBOca"
+                      },
+                      {
+                        "label": "03. Pulse - basse1",
+                        "playerLabel": "Pulse T94 - 03. Pulse - basse1",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T94",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1cmCe5AOAku06zNx4MMwaH4gebTzyi_G1"
+                      },
+                      {
+                        "label": "04. Pulse - basse2",
+                        "playerLabel": "Pulse T94 - 04. Pulse - basse2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T94",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1RE-Lkl6pB-n4GOyrBSbTqIkFhbz9LKH1"
+                      },
+                      {
+                        "label": "05. Pulse - soprane1",
+                        "playerLabel": "Pulse T94 - 05. Pulse - soprane1",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T94",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=14FwLJPt604QdqlEG4Oc5oGn7sz0C9Ode"
+                      },
+                      {
+                        "label": "06. Pulse - soprane2",
+                        "playerLabel": "Pulse T94 - 06. Pulse - soprane2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T94",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1KY226oJ8FOJp-Qj_dRto4sEh5RX5kH7k"
+                      },
+                      {
+                        "label": "07. Pulse - tenor1",
+                        "playerLabel": "Pulse T94 - 07. Pulse - tenor1",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T94",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1H0OoQPXqK0fYtn78NsDBGI8tYQGz5bqa"
+                      },
+                      {
+                        "label": "08. Pulse - tenor2",
+                        "playerLabel": "Pulse T94 - 08. Pulse - tenor2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T94",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1AuvYuwcWDkMNZ2B7_udQsmNi-6moF7XE"
+                      },
+                      {
+                        "label": "09. Pulse - tutti",
+                        "playerLabel": "Pulse T94 - 09. Pulse - tutti",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T94",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1fc1JlyxOMaOy2WXjPeAlMpRDbWZmLg3O"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "title": "01. Pulse - alto1",
+                  "playerLabel": "Pulse T94 - 01. Pulse - alto1",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T94",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1JsQKgSzEipSpRWmXbGJBa2SqHIKKDR8x"
+                },
+                {
+                  "title": "02. Pulse - alto2",
+                  "playerLabel": "Pulse T94 - 02. Pulse - alto2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T94",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=15oKi529C-G4PKD62PWbWWPy8E8YzBOca"
+                },
+                {
+                  "title": "03. Pulse - basse1",
+                  "playerLabel": "Pulse T94 - 03. Pulse - basse1",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T94",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1cmCe5AOAku06zNx4MMwaH4gebTzyi_G1"
+                },
+                {
+                  "title": "04. Pulse - basse2",
+                  "playerLabel": "Pulse T94 - 04. Pulse - basse2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T94",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1RE-Lkl6pB-n4GOyrBSbTqIkFhbz9LKH1"
+                },
+                {
+                  "title": "05. Pulse - soprane1",
+                  "playerLabel": "Pulse T94 - 05. Pulse - soprane1",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T94",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=14FwLJPt604QdqlEG4Oc5oGn7sz0C9Ode"
+                },
+                {
+                  "title": "06. Pulse - soprane2",
+                  "playerLabel": "Pulse T94 - 06. Pulse - soprane2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T94",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1KY226oJ8FOJp-Qj_dRto4sEh5RX5kH7k"
+                },
+                {
+                  "title": "07. Pulse - tenor1",
+                  "playerLabel": "Pulse T94 - 07. Pulse - tenor1",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T94",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1H0OoQPXqK0fYtn78NsDBGI8tYQGz5bqa"
+                },
+                {
+                  "title": "08. Pulse - tenor2",
+                  "playerLabel": "Pulse T94 - 08. Pulse - tenor2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T94",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1AuvYuwcWDkMNZ2B7_udQsmNi-6moF7XE"
+                },
+                {
+                  "title": "09. Pulse - tutti",
+                  "playerLabel": "Pulse T94 - 09. Pulse - tutti",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Pulse%20T94",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1fc1JlyxOMaOy2WXjPeAlMpRDbWZmLg3O"
+                }
+              ]
+            }
+          },
+          {
+            "title": "Rocky Road to Dublin T80",
+            "titleFooter": "6 Tracks",
+            "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Rocky%20Road%20to%20Dublin%20T80",
+            "imageFiller": "cover",
+            "action": "panel:data",
+            "data": {
+              "headline": "Rocky Road to Dublin T80",
+              "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+              "template": {
+                "type": "default",
+                "layout": "0,0,12,1",
+                "color": "msx-black-soft",
+                "icon": "msx-white-soft:music-note"
+              },
+              "items": [
+                {
+                  "title": "▶ Play Full Album",
+                  "icon": "play-arrow",
+                  "color": "msx-white-soft",
+                  "action": "playlist:auto:0",
+                  "data": {
+                    "items": [
+                      {
+                        "label": "01. Rocky Road to Dublin T80 - alto1-alto2",
+                        "playerLabel": "Rocky Road to Dublin T80 - 01. Rocky Road to Dublin T80 - alto1-alto2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Rocky%20Road%20to%20Dublin%20T80",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1KwZ0ZQn4R9DxF1zEg6hMO9d60QOXndOE"
+                      },
+                      {
+                        "label": "02. Rocky Road to Dublin T80 - basse1-basse2",
+                        "playerLabel": "Rocky Road to Dublin T80 - 02. Rocky Road to Dublin T80 - basse1-basse2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Rocky%20Road%20to%20Dublin%20T80",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1zvku2NzJUpE8KO0JYvP903eBbUPe9DDG"
+                      },
+                      {
+                        "label": "03. Rocky Road to Dublin T80 - piano",
+                        "playerLabel": "Rocky Road to Dublin T80 - 03. Rocky Road to Dublin T80 - piano",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Rocky%20Road%20to%20Dublin%20T80",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1pAWmrhiwfAVuLgCxJzEQNNmjy3LB4Lih"
+                      },
+                      {
+                        "label": "04. Rocky Road to Dublin T80 - soprane1-soprane2",
+                        "playerLabel": "Rocky Road to Dublin T80 - 04. Rocky Road to Dublin T80 - soprane1-soprane2",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Rocky%20Road%20to%20Dublin%20T80",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=10uK0B2c4WM4mEmmza11egGb9wgNP1pdz"
+                      },
+                      {
+                        "label": "05. Rocky Road to Dublin T80 - tenor",
+                        "playerLabel": "Rocky Road to Dublin T80 - 05. Rocky Road to Dublin T80 - tenor",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Rocky%20Road%20to%20Dublin%20T80",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1BATnz_foWZ0Of5wODzWftDzP2C4xSw8z"
+                      },
+                      {
+                        "label": "06. Rocky Road to Dublin T80 - tutti",
+                        "playerLabel": "Rocky Road to Dublin T80 - 06. Rocky Road to Dublin T80 - tutti",
+                        "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Rocky%20Road%20to%20Dublin%20T80",
+                        "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1R6kWZxV8vFlJcXItr4UKNJ0VDvSQI9Ao"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "title": "01. Rocky Road to Dublin T80 - alto1-alto2",
+                  "playerLabel": "Rocky Road to Dublin T80 - 01. Rocky Road to Dublin T80 - alto1-alto2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Rocky%20Road%20to%20Dublin%20T80",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1KwZ0ZQn4R9DxF1zEg6hMO9d60QOXndOE"
+                },
+                {
+                  "title": "02. Rocky Road to Dublin T80 - basse1-basse2",
+                  "playerLabel": "Rocky Road to Dublin T80 - 02. Rocky Road to Dublin T80 - basse1-basse2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Rocky%20Road%20to%20Dublin%20T80",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1zvku2NzJUpE8KO0JYvP903eBbUPe9DDG"
+                },
+                {
+                  "title": "03. Rocky Road to Dublin T80 - piano",
+                  "playerLabel": "Rocky Road to Dublin T80 - 03. Rocky Road to Dublin T80 - piano",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Rocky%20Road%20to%20Dublin%20T80",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1pAWmrhiwfAVuLgCxJzEQNNmjy3LB4Lih"
+                },
+                {
+                  "title": "04. Rocky Road to Dublin T80 - soprane1-soprane2",
+                  "playerLabel": "Rocky Road to Dublin T80 - 04. Rocky Road to Dublin T80 - soprane1-soprane2",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Rocky%20Road%20to%20Dublin%20T80",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=10uK0B2c4WM4mEmmza11egGb9wgNP1pdz"
+                },
+                {
+                  "title": "05. Rocky Road to Dublin T80 - tenor",
+                  "playerLabel": "Rocky Road to Dublin T80 - 05. Rocky Road to Dublin T80 - tenor",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Rocky%20Road%20to%20Dublin%20T80",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1BATnz_foWZ0Of5wODzWftDzP2C4xSw8z"
+                },
+                {
+                  "title": "06. Rocky Road to Dublin T80 - tutti",
+                  "playerLabel": "Rocky Road to Dublin T80 - 06. Rocky Road to Dublin T80 - tutti",
+                  "image": "https://via.placeholder.com/400x400/162447/ffffff?text=Rocky%20Road%20to%20Dublin%20T80",
+                  "action": "audio:https://drive.google.com/uc?export=download&id=1R6kWZxV8vFlJcXItr4UKNJ0VDvSQI9Ao"
+                }
+              ]
+            }
           }
         ]
       }
