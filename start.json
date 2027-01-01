@@ -1,0 +1,5 @@
+{
+  "name": "My Audio Hub",
+  "version": "1.0.0",
+  "parameter": "menu:https://thierry-d.github.io/msx/menu.json"
+}
