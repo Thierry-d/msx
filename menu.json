@@ -26,6 +26,7 @@
               "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
               "template": {
                 "type": "default",
+                "layout": "0,0,6,2",
                 "color": "msx-black-soft",
                 "icon": "msx-white-soft:music-note"
               },
@@ -132,6 +133,7 @@
               "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
               "template": {
                 "type": "default",
+                "layout": "0,0,6,2",
                 "color": "msx-black-soft",
                 "icon": "msx-white-soft:music-note"
               },
@@ -290,7 +292,7 @@
               "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
               "template": {
                 "type": "default",
-                
+                "layout": "0,0,6,2",
                 "color": "msx-black-soft",
                 "icon": "msx-white-soft:music-note"
               },
@@ -436,7 +438,7 @@
               "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
               "template": {
                 "type": "default",
-                
+                "layout": "0,0,6,2",
                 "color": "msx-black-soft",
                 "icon": "msx-white-soft:music-note"
               },
@@ -530,7 +532,7 @@
               "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
               "template": {
                 "type": "default",
-                
+                "layout": "0,0,6,2",
                 "color": "msx-black-soft",
                 "icon": "msx-white-soft:music-note"
               },
@@ -637,7 +639,7 @@
               "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
               "template": {
                 "type": "default",
-                
+                "layout": "0,0,6,2",
                 "color": "msx-black-soft",
                 "icon": "msx-white-soft:music-note"
               },
@@ -744,7 +746,7 @@
               "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
               "template": {
                 "type": "default",
-                
+                "layout": "0,0,6,2",
                 "color": "msx-black-soft",
                 "icon": "msx-white-soft:music-note"
               },
@@ -838,7 +840,7 @@
               "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
               "template": {
                 "type": "default",
-                
+                "layout": "0,0,6,2",
                 "color": "msx-black-soft",
                 "icon": "msx-white-soft:music-note"
               },
@@ -932,7 +934,7 @@
               "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
               "template": {
                 "type": "default",
-                
+                "layout": "0,0,6,2",
                 "color": "msx-black-soft",
                 "icon": "msx-white-soft:music-note"
               },
@@ -1091,7 +1093,7 @@
               "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
               "template": {
                 "type": "default",
-                
+                "layout": "0,0,6,2",
                 "color": "msx-black-soft",
                 "icon": "msx-white-soft:music-note"
               },
@@ -1224,7 +1226,7 @@
               "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
               "template": {
                 "type": "default",
-                
+                "layout": "0,0,6,2",
                 "color": "msx-black-soft",
                 "icon": "msx-white-soft:music-note"
               },
@@ -1318,7 +1320,7 @@
               "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
               "template": {
                 "type": "default",
-                
+                "layout": "0,0,6,2",
                 "color": "msx-black-soft",
                 "icon": "msx-white-soft:music-note"
               },
@@ -1360,7 +1362,7 @@
               "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
               "template": {
                 "type": "default",
-                
+                "layout": "0,0,6,2",
                 "color": "msx-black-soft",
                 "icon": "msx-white-soft:music-note"
               },
@@ -1454,7 +1456,7 @@
               "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
               "template": {
                 "type": "default",
-                
+                "layout": "0,0,6,2",
                 "color": "msx-black-soft",
                 "icon": "msx-white-soft:music-note"
               },
@@ -1496,7 +1498,7 @@
               "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
               "template": {
                 "type": "default",
-                
+                "layout": "0,0,6,2",
                 "color": "msx-black-soft",
                 "icon": "msx-white-soft:music-note"
               },
@@ -1538,7 +1540,7 @@
               "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
               "template": {
                 "type": "default",
-                
+                "layout": "0,0,6,2",
                 "color": "msx-black-soft",
                 "icon": "msx-white-soft:music-note"
               },
@@ -1684,7 +1686,7 @@
               "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
               "template": {
                 "type": "default",
-                
+                "layout": "0,0,6,2",
                 "color": "msx-black-soft",
                 "icon": "msx-white-soft:music-note"
               },
@@ -1830,7 +1832,7 @@
               "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
               "template": {
                 "type": "default",
-                
+                "layout": "0,0,6,2",
                 "color": "msx-black-soft",
                 "icon": "msx-white-soft:music-note"
               },
@@ -1976,7 +1978,7 @@
               "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
               "template": {
                 "type": "default",
-                
+                "layout": "0,0,6,2",
                 "color": "msx-black-soft",
                 "icon": "msx-white-soft:music-note"
               },
