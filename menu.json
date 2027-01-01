@@ -43,7 +43,7 @@
                         "playerLabel": "01-Rocky road to Dublin T100 - 01. Rocky Road to Dublin T100 - alto1-alto2",
                         "image": "https://via.placeholder.com/400x400/162447/ffffff?text=01-Rocky%20road%20to%20Dublin%20T100",
                         "background": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1920&q=80",
-                        "action": "audio:https://drive.google.com/uc?export=download&id=1TPSFpxYcseGfHM42RP0PG9onHanBK9u7"
+                        "action": "audio:https://drive.google.com/uc?export=download&id=1TPSFpxYcseGfHM42RP0PG9onHanBK9u7&alt=media"
                       },
                       {
                         "label": "02. Rocky Road to Dublin T100 - basse1-basse2",
